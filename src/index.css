@@ -310,7 +310,6 @@ h3 {
   display: block;
   width: 100%;
   height: auto;
-  mix-blend-mode: multiply;
   user-select: none;
 }
 

@@ -138,7 +138,7 @@ export default function Hero({ onCtaClick }) {
         >
           <motion.img
             className="hero-logo-image"
-            src={assetUrl('che-fatto-logo.jpg')}
+            src={assetUrl('che-fatto-logo.webp')}
             alt="Che Fatto · Pizzeria Napoletana · Since 2026"
             animate={{ y: [0, -14, 0], rotate: [-2, 2, -2] }}
             transition={{ duration: 1.4, repeat: Infinity, ease: 'easeInOut' }}
